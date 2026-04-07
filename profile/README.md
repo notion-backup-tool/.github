@@ -1,9 +1,9 @@
 # 💾 Notion Backup Tool – Offline Workspace Exporter
 
-![API-Free](https://img.shields.io/badge/no-api-required-brightgreen?style=flat-square)
-![Full Export](https://img.shields.io/badge/full-workspace-export-blue?style=flat-square)
-![Markdown Output](https://img.shields.io/badge/output-markdown-%23000000?style=flat-square)
-![Preserves Structure](https://img.shields.io/badge/preserves-folder-structure-%2344CC11?style=flat-square)
+![Static Badge](https://img.shields.io/badge/no_api_required-brightgreen?style=flat-square)
+![Static Badge](https://img.shields.io/badge/full_workspace_export-blue?style=flat-square)
+![Static Badge](https://img.shields.io/badge/output-markdown-black?style=flat-square)
+![Static Badge](https://img.shields.io/badge/preserves_structure-44CC11?style=flat-square)
 ![Windows 10+](https://img.shields.io/badge/Windows-10%2B-0078D6?style=flat-square)
 ![Status Stable](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)
 
